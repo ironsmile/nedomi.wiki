@@ -1,6 +1,6 @@
 ## nedomi Aplha 1
 
-*This is our development diary where we keep track of what is going on and what is about to happen. Unfortunatelly it is in Bulgarian. We will try to contain it in this place and will continue to use just as long as we are still only bulgarians commiting in the repo.*
+*This is our development diary where we keep track of what is going on and what is about to happen. Unfortunatelly it is in Bulgarian. We will try to contain it to this place and will continue to use it just as long as we are still only bulgarians commiting in the repo. Granted, not many will decide to contribute to project which has so much illegible stuff in it.*
 
 За да можем да пуснем първата алфа ще ни трбват няколко неща. Най - общо казано това са следните:
 
