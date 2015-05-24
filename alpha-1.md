@@ -1,0 +1,10 @@
+## nedomi Aplha 1
+
+*This is our development diary where we keep track of what is going on and what is about to happen. Unfortunatelly it is in Bulgarian. We will try to contain it in this place and will continue to use just as long as we are still only bulgarians commiting in the repo.*
+
+За да можем да пуснем първата алфа ще ни трбват няколко неща. Най - общо казано това са следните:
+
+* Създаване на модули за логика на request-a, изходни филтри, входящи филтри, ъпстрийм, лог
+* Зареждане на кеша от диска
+* Разбиране на HTTP хедърите за кеширане
+
