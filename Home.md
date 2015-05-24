@@ -1,1 +1,1 @@
-Welcome to the nedomi wiki!
+We use this wiki for development stuff. If you are looking for information regarding the usage of nedomi, see its README file.
