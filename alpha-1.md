@@ -9,3 +9,5 @@
 * [Разбиране на HTTP хедърите за кеширане](HTTP-caching-spec)
 * [mpeg4 и flv модули за ?start=](progressive-download)
 * [Google's context lib](contexts)
+
+Докато правим всички тези неща ще трябва да проверяваме и [производителноста](performance) на сървъра.
