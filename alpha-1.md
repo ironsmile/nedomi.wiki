@@ -4,7 +4,7 @@
 
 За да можем да пуснем първата алфа ще ни трбват няколко неща. Най - общо казано това са следните:
 
-* Създаване на модули за [логика на request-a](modules-core), [изходни филтри](modules-output), [входящи филтри](modules-input), [ъпстрийм](modules-upstream), [лог](modules-log)
+* Създаване на модули за [логика на request-a](modules-core), [изходни филтри](modules-output), [входящи филтри](modules-input), [ъпстрийм](modules-upstream), [лог](modules-log). Ще трябва да помислим и за тяхната [конфигурация](modules-configuration).
 * [Зареждане на кеша от диска](cache-loading)
 * [Разбиране на HTTP хедърите за кеширане](HTTP-caching-spec)
 * [mpeg4 и flv модули за ?start=](progressive-download)
