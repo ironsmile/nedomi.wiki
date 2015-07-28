@@ -28,3 +28,4 @@
 
 * [#14 LRU size bug](../issues/14)
 * [#1 Mid request origin changes](../issues/1)
+* [#27 Server Status page does not show cache statistics](../issues/27)
