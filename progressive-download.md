@@ -1,4 +1,4 @@
-# Progressive Vide
+# Progressive Videо
 
 Трудноста тук е `start` параметъра. Трябва да се грижим за два контейнера:
 
