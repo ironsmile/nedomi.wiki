@@ -1,6 +1,6 @@
 ## Reasons
 
-Our release branches are in the form "realese/<version-number>". Every release is tagged from such a branch. We want to be able to reproducibly build them in any point of time. Due to particularities in the Go the only way to achieve this is by keeping the source of the dependencies in you own source tree, which is called vendoring from now on.
+Our release branches are in the form "release/[version-number]". Every release is tagged from such a branch. We want to be able to reproducibly build them in any point of time. Due to particularities in the Go the only way to achieve this is by keeping the source of the dependencies in you own source tree, which is called vendoring from now on.
 
 ## Tools
 
